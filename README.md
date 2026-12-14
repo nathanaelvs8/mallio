@@ -29,14 +29,15 @@ Buka `site.config.ts`:
 
 ```ts
 contact: {
-  whatsapp: "6281234567890", // kode negara, tanpa + dan spasi
-  instagram: "mallio.id",    // tanpa @
-  email: "halo@mallio.id",
+  whatsapp: "",                  // kode negara, tanpa + dan spasi
+  instagram: "",                 // nama akun tanpa @
+  email: "halo@mallio.example",
 },
 ```
 
-> Isi saat ini masih **contoh**, ganti dengan kontak asli. Kosongkan (`""`) untuk menyembunyikan
-> tombolnya. Kalau semuanya kosong, bagian kontak menampilkan "Kontak akan segera tersedia."
+> Saat ini hanya email yang tampil, dan alamatnya masih **sementara**: ganti dengan email asli.
+> Isi `whatsapp`/`instagram` untuk memunculkan tombolnya; yang kosong (`""`) disembunyikan.
+> Kalau semuanya kosong, bagian kontak menampilkan "Kontak akan segera tersedia."
 
 ## 3. Menjalankan di komputer
 

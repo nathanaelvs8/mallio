@@ -2,11 +2,11 @@ export const site = {
   name: "Mallio",
   tagline: "Bawa ruang ganti mall ke rumahmu.",
   youtubeId: "ZsZSWQKqBKk",
-  // ⚠ DATA CONTOH SEMENTARA — ganti dengan kontak asli sebelum link web disebar.
+  // Kontak yang dikosongkan ("") tidak ditampilkan.
   contact: {
-    whatsapp: "6281234567890", // format: kode negara tanpa + dan spasi. Kosongkan ("") bila tidak dipakai.
-    instagram: "mallio.id", // tanpa @
-    email: "halo@mallio.id",
+    whatsapp: "", // format: kode negara tanpa + dan spasi
+    instagram: "", // nama akun tanpa @
+    email: "halo@mallio.example", // ⚠ alamat sementara, ganti dengan email asli
   },
   deliveryFee: 15000,
   area: "Tangerang City Mall, Kota Tangerang",

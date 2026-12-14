@@ -63,7 +63,7 @@ export function Contact() {
         <Reveal delay={0.1} className="mt-10">
           {links.length > 0 ? (
             <ul className="flex flex-wrap justify-center gap-3">
-              {links.map((l) => {
+              {links.map((l, i) => {
                 const Icon = contactIcons[l.kind];
                 return (
                   <li key={l.kind}>
@@ -71,7 +71,7 @@ export function Contact() {
                       href={l.href}
                       {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                       className={`inline-flex min-h-13 items-center gap-3 rounded-full px-6 text-[17px] font-bold transition-colors ${
-                        l.kind === "whatsapp"
+                        i === 0
                           ? "bg-cream text-plum-900 hover:bg-white"
                           : "text-white ring-1 ring-white/30 ring-inset hover:bg-white/10"
                       }`}

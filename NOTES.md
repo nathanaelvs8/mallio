@@ -2,11 +2,10 @@
 
 ## Yang perlu kamu lakukan
 
-1. **Ganti kontak contoh** di `site.config.ts`. Saat ini masih data contoh
-   (`6281234567890`, `mallio.id`, `halo@mallio.id`). Nomor/akun/domain itu bisa jadi milik
-   orang lain, jadi **wajib diganti sebelum link web disebar**. Kontak yang dikosongkan (`""`)
-   otomatis disembunyikan; kalau semuanya kosong, bagian kontak menampilkan
-   "Kontak akan segera tersedia."
+1. **Ganti email sementara** di `site.config.ts`. Saat ini hanya email yang tampil
+   (`halo@mallio.example`, domain `.example` khusus contoh dan tidak bisa menerima email).
+   WhatsApp dan Instagram dikosongkan sehingga tombolnya tidak muncul. Kalau semuanya kosong,
+   bagian kontak menampilkan "Kontak akan segera tersedia."
 2. **Thumbnail YouTube**: halaman memakai thumbnail otomatis dari YouTube
    (`maxresdefault.jpg`). Thumbnail video saat ini menampilkan wajah dan nama/jabatan anggota tim.
    Kalau tidak mau ada info tim di halaman, ganti thumbnail video lewat YouTube Studio
