@@ -1,6 +1,8 @@
 export const site = {
   name: "Mallio",
   tagline: "Bawa ruang ganti mall ke rumahmu.",
+  // Alamat resmi situs, dipakai untuk link pratinjau (Open Graph).
+  url: "https://mallio-id.vercel.app",
   youtubeId: "ZsZSWQKqBKk",
   // Kontak yang dikosongkan ("") tidak ditampilkan.
   contact: {
