@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mallio — landing page
 
-## Getting Started
+Web promosi Mallio: **membawa ruang ganti mall ke rumah.**
+Next.js (App Router) + TypeScript + Tailwind CSS + Framer Motion. Satu halaman, tanpa backend.
 
-First, run the development server:
+Catatan keputusan desain & status aset ada di [NOTES.md](NOTES.md).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 1. Menaruh aset
+
+Semua aset ada di folder `public/`:
+
+```
+public/
+  app/            screenshot aplikasi asli (portrait, tanpa status bar)
+    beranda.png  katalog.png  detail-produk.png  keranjang.png
+    lacak-petugas.png  sesi-coba.png  pembayaran.png  selesai.png
+  brand/          (opsional) logo-mallio.png
+  og/og-image.png gambar pratinjau saat link dibagikan (1200×630)
+  icons/          favicon
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Untuk mengganti screenshot, timpa file dengan **nama yang sama**. Ukuran yang dipakai saat ini
+900×1742 px; gambar lain dengan rasio serupa tetap bisa dipakai. Kalau sebuah file hilang,
+halaman menampilkan kotak placeholder berlabel nama layar.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 2. Mengisi kontak
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Buka `site.config.ts`:
 
-## Learn More
+```ts
+contact: {
+  whatsapp: "6281234567890", // kode negara, tanpa + dan spasi
+  instagram: "mallio.id",    // tanpa @
+  email: "halo@mallio.id",
+},
+```
 
-To learn more about Next.js, take a look at the following resources:
+> Isi saat ini masih **contoh**, ganti dengan kontak asli. Kosongkan (`""`) untuk menyembunyikan
+> tombolnya. Kalau semuanya kosong, bagian kontak menampilkan "Kontak akan segera tersedia."
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 3. Menjalankan di komputer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm install
+npm run dev
+```
 
-## Deploy on Vercel
+Buka http://localhost:3000. Cek build produksi dengan `npm run build`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 4. Deploy ke Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Lewat GitHub (disarankan)**
+1. Push repo ini ke GitHub.
+2. Di [vercel.com](https://vercel.com) → **Add New… → Project** → pilih repo → **Import**.
+3. Framework otomatis terdeteksi sebagai Next.js. Klik **Deploy**.
+4. Setiap push ke branch `main` akan otomatis di-deploy ulang.
+
+**Lewat terminal**
+
+```bash
+npx vercel        # deploy pratinjau
+npx vercel --prod # deploy produksi
+```
+
+## 5. Mengganti video YouTube
+
+Ubah `youtubeId` di `site.config.ts` (bagian setelah `youtu.be/` pada link video), contoh:
+
+```ts
+youtubeId: "ZsZSWQKqBKk",
+```
+
+Thumbnail dan pemutar otomatis mengikuti.
